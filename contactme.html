@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework01 : My Resume</title>
+    <style>
+        .container {
+            border: 1px solid black;
+            width: 400px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        input{
+            width: 350px;
+        }
+        select{
+            width: 355px;
+        }
+
+        .message {
+            height: 400px;
+        }
+
+        .boxout {
+            margin: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxout">
+        <hr>
+        <a href="index.html">Home</a>
+        <span> | </span>
+        <a href="education.html">Education</a>
+        <span> | </span>
+        <a href="work.html">WorkExperience</a>
+        <span> | </span>
+        <a href="">Contact Me</a>
+        <hr>
+        <h2>Contact Me</h2>
+        <br>
+        <div class="container">
+            <form action="">
+                <p>Enter your info.</p>
+                <label for="yourname">Your name :</label>
+                <br>
+                <input type="text" id="yourname">
+                <br>
+                <br>
+                <label for="youremail">Your E-mail :</label>
+                <br>
+                <input type="text" id="youremail">
+                <br>
+                <br>
+                <label for="gender">Gender :</label><br>
+                <select name="gender" id="gender">
+                    <option value="" selected disabled>Select...</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+                <br>
+                <br>
+                <label for="message" class="message">Message: </label>
+                <br>
+                <textarea name="message" id="message" rows="10" cols=" 45"></textarea>
+                <br>
+                <br>
+                <button type="submit">Send</button>
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </div>
+    </div>
+</body>
+
+</html>
